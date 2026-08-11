@@ -1,0 +1,36 @@
+# Build
+build/
+cmake-build-*/
+out/
+.vs/
+*.user
+*.suo
+CMakeUserPresets.json
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# JUCE / plugins
+**/_deps/
+third_party/JUCE/
+third_party/*.zip
+*.exp
+*.ilk
+*.pdb
+*.lib
+*.dll
+*.exe
+!Scripts/**
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Spec extract (temp)
+_spec_extract.md
+
+# Generated
+**/BinaryData.*

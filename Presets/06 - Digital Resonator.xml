@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- ColorMap factory preset (mirror of in-plugin FactoryPresets program list).
+     Load via host program menu, or paste values into APVTS state. -->
+<ColorMapPreset name="06 - Digital Resonator" version="0.3.0"/>
